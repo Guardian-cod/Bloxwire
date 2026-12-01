@@ -1,17 +1,17 @@
 {
-  "week": "2026-11-24",
-  "intro": "The ten most-played Roblox games this week. Blox Fruits passes Adopt Me!, Dandy's World jumps three places after its 1.0 launch, and the relaunched Anime Crusaders X is new at No. 10.",
-  "method": "Ranked by player counts on the public tracker Endgametools (snapshot Nov 24, 2026, 00:46 UTC), cross-checked with Livecounts (latest update 13:13 UTC, read Nov 24). The trackers disagree in places: Livecounts had Throw Food For Animals at No. 4, 99 Nights in the Forest at No. 6 and Dandy's World at No. 10.",
+  "week": "2026-12-01",
+  "intro": "The ten most-played Roblox games this week. Adopt Me! jumps back to No. 2, Anime Crusaders X keeps climbing, and Pet Simulator 99 returns after its Squishy update.",
+  "method": "Ranked by average position across three readings: Endgametools' Top Playing Now chart (Nov 30, 2026, 08:02 UTC), Endgametools' daily player reading for Nov 30, and Livecounts (14:05 UTC, read Dec 1). Player numbers in the notes are Endgametools' Nov 30 daily reading. The trackers disagree in places, especially on Murder Mystery 2 (No. 5 to No. 12).",
   "entries": [
-    { "rank": 1, "prev": 1, "name": "Steal An Egg", "placeId": 107778070777162, "genre": "Simulation", "note": "Still No. 1 by a mile, with about 517,000 players on Nov 24.", "post": "steal-an-egg-biggest-game-on-roblox" },
-    { "rank": 2, "prev": 2, "name": "Brookhaven RP", "placeId": 4924922222, "genre": "Roleplay", "note": "Holding No. 2 with about 342,000 players." },
-    { "rank": 3, "prev": 4, "name": "Blox Fruits", "placeId": 2753915549, "genre": "RPG", "note": "Up one, with about 248,000 players on Nov 24." },
-    { "rank": 4, "prev": 3, "name": "Adopt Me!", "placeId": 920587237, "genre": "Roleplay", "note": "Down one, but close behind with about 242,000 players." },
-    { "rank": 5, "prev": 5, "name": "Throw Food For Animals", "placeId": 120219252362013, "genre": "Simulation", "note": "Holding No. 5 with about 158,000 players; Livecounts has it at No. 4.", "post": "throw-food-for-animals-roblox" },
-    { "rank": 6, "prev": 6, "name": "Murder Mystery 2", "placeId": 142823291, "genre": "Survival", "note": "Steady at No. 6 with about 147,000 players." },
-    { "rank": 7, "prev": 10, "name": "Dandy's World [1.0]", "placeId": 16116270224, "genre": "Horror", "note": "Up three after leaving alpha, with about 139,000 players on Nov 24.", "post": "dandys-world-1-0-update-november-20" },
-    { "rank": 8, "prev": 8, "name": "99 Nights in the Forest", "placeId": 79546208627805, "genre": "Survival", "note": "Holding No. 8 with about 128,000 players." },
-    { "rank": 9, "prev": 7, "name": "RIVALS", "placeId": 17625359962, "genre": "Shooter", "note": "Down two, with about 113,000 players." },
-    { "rank": 10, "prev": null, "name": "Anime Crusaders X", "placeId": 107573139811370, "genre": "Tower Defense", "note": "New: relaunched in mid-November, now about 94,000 players.", "post": "anime-crusaders-x-comeback" }
+    { "rank": 1, "prev": 1, "name": "Steal An Egg", "placeId": 107778070777162, "genre": "Simulation", "note": "No. 1 on every tracker, with about 535,000 players on Nov 30.", "post": "steal-an-egg-biggest-game-on-roblox" },
+    { "rank": 2, "prev": 4, "name": "Adopt Me!", "placeId": 920587237, "genre": "Roleplay", "note": "Up two and up 71% in a week, with about 526,000 players." },
+    { "rank": 3, "prev": 2, "name": "Brookhaven RP", "placeId": 4924922222, "genre": "Roleplay", "note": "Down one, with about 364,000 players." },
+    { "rank": 4, "prev": 3, "name": "Blox Fruits", "placeId": 2753915549, "genre": "RPG", "note": "Down one and 13% lower than last week, at about 204,000 players." },
+    { "rank": 5, "prev": 8, "name": "99 Nights in the Forest", "placeId": 79546208627805, "genre": "Survival", "note": "Up three, with about 145,000 players (+23% in a week)." },
+    { "rank": 6, "prev": 10, "name": "Anime Crusaders X", "placeId": 107573139811370, "genre": "Tower Defense", "note": "Up four, with about 128,000 players (+44% in a week).", "post": "anime-crusaders-x-comeback" },
+    { "rank": 7, "prev": 9, "name": "RIVALS", "placeId": 17625359962, "genre": "Shooter", "note": "Up two, with about 126,000 players." },
+    { "rank": 8, "prev": 5, "name": "Throw Food For Animals", "placeId": 120219252362013, "genre": "Simulation", "note": "Down three; about 110,000 players, 39% fewer than a week ago.", "post": "throw-food-for-animals-roblox" },
+    { "rank": 9, "prev": 6, "name": "Murder Mystery 2", "placeId": 142823291, "genre": "Survival", "note": "About 173,000 players on Nov 30, but only No. 12 on the morning chart." },
+    { "rank": 10, "prev": null, "name": "Pet Simulator 99!", "placeId": 8737899170, "genre": "Simulation", "note": "New: up 147% in a week after the Squishy Trading update, about 115,000 players.", "post": "pet-simulator-99-squishy-update-comeback" }
   ]
 }
